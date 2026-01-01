@@ -1,6 +1,6 @@
 <div align="center">
 
-![Image](https://github.com/user-attachments/assets/27404913-8ac0-4bca-a228-84af415661f1)
+<img src="https://github.com/user-attachments/assets/27404913-8ac0-4bca-a228-84af415661f1" width="180" alt="One Coin Logo"/>
 
 # one coin
 
